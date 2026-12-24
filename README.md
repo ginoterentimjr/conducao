@@ -46,3 +46,11 @@ Filtro por cliente (treinamentos sem cliente aparecem como Gino Terentim) e exib
 ## Radar de editais
 
 A pasta `radar/` publica o painel do radar de editais (`ginoterentimjr.github.io/conducao/radar/`): oportunidades do PNCP aderentes ao portfólio, funil, pendências, resultados e retornos. Usa a mesma conexão desta página (token no navegador) e lê a pasta `radar-editais/` do repositório privado de dados; grava apenas `radar-editais/acompanhamento.json`.
+
+## Painel acadêmico da Turma 1 do MBA
+
+A pasta `turma1/` publica o painel de notas da Turma 1 (`ginoterentimjr.github.io/conducao/turma1/`): situação consolidada, disciplinas a refazer, ficha de cada aluno, matriz de notas e exportação em Excel, PDF e CSV. Usa a mesma conexão desta página (token no navegador) e lê e grava apenas `mba-turma1/notas.json` no repositório privado de dados. Nenhum nome ou nota fica neste repositório.
+
+Atualização: tela Atualizar (planilha de notas em .xlsx com as colunas "M1 ... Nota"; a cor do tema 9 ou vermelha indica reprovação e a amarela, recuperação), edição na ficha do aluno ou pela conversa, regravando o JSON.
+
+Fotos do Unsplash (IDs): 1547471080-7cc2caa01a7e, 1551632811-561732d1e306, 1522202176988-66273c2fd55f, 1541829070764-84a7d30dd3f3, 1498243691581-b145c3f54a5a, 1434030216411-0b793f4b4173.

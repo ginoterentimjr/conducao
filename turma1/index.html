@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Painel acadêmico da Turma 1 · Gino Terentim</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1B1512">
+<link rel="stylesheet" href="turma1.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#/"><img src="../assets/logo-gt.png" alt=""><span><b>GINO TERENTIM</b><small>RETHINKING LEARNING</small></span></a>
+  <nav class="nav" aria-label="Seções do painel">
+    <a href="#/">Visão geral</a><a href="#/refazer">A refazer</a><a href="#/alunos">Alunos</a><a href="#/disciplinas">Disciplinas</a><a href="#/matriz">Matriz de notas</a><a href="#/atualizar">Atualizar</a>
+  </nav>
+  <div class="exp"><button class="btn-exp" id="btExp" aria-haspopup="true" aria-expanded="false">Exportar</button><div class="menu" id="menuExp" hidden></div></div>
+</header>
+<main id="app"></main>
+<div id="gaveta" class="gaveta" hidden><div class="fundo" data-fechar></div><aside role="dialog" aria-modal="true" aria-label="Detalhe" tabindex="-1"></aside></div>
+<div id="dica" class="dica" hidden></div>
+<div id="aviso" class="aviso" role="status" hidden></div>
+<script src="../vendor/jszip.min.js"></script>
+<script src="planilha.js"></script>
+<script src="turma1.js"></script>
+</body>
+</html>
