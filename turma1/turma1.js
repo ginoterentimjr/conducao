@@ -82,7 +82,7 @@ const T = {
     const hs = FAIXAS.map(([, x, y]) => A.filter(a => { const m = Math.round(media(a) * 10) / 10; return m >= x && m < y; }).length), mh = Math.max(...hs);
     const mt = Object.keys(MOT).map(k => [k, A.reduce((t, a) => t + pends(a).filter(p => p.sit === 'refazer' && p.motivo === k).length, 0)]), mm = Math.max(...mt.map(x => x[1]), 1);
     const rec = A.reduce((t, a) => t + Object.keys(a.rec || {}).length, 0);
-    return `<section class="capa"><div><p class="sobr">${esc(D.curso)} · ${esc(D.turma)}</p><h1>Situação acadêmica <em>de toda a turma</em></h1><p>Notas de ${D.disciplinas.length} disciplinas, resultado das recuperações e quem precisa refazer cada disciplina. Notas de ${dia(D.baseNotas)}, atualizado em ${quando(D.atualizado)}.</p><div class="kpis">
+    return `<section class="capa"><div><img class="mba" src="img/logo-mba.png" alt="Gino Terentim, MBA Gestão Estratégica de Valor"><p class="sobr">${esc(D.curso)} · ${esc(D.turma)}</p><h1>Situação acadêmica <em>de toda a turma</em></h1><p>Notas de ${D.disciplinas.length} disciplinas, resultado das recuperações e quem precisa refazer cada disciplina. Notas de ${dia(D.baseNotas)}, atualizado em ${quando(D.atualizado)}.</p><div class="kpis">
     ${kpi(A.length, 'alunos com notas', `${D.disciplinas.length} disciplinas lançadas`, '#/alunos', '#6D625B', 'M16 21v-2a4 4 0 0 0-8 0v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8')}
     ${kpi(n, 'sem pendência', `${Math.round(n / A.length * 100)}% da turma`, '#/alunos?sit=ok', SIT.ok.c, SIT.ok.ic)}
     ${kpi(com('refazer'), 'precisam refazer', pl(nd('refazer'), 'disciplina no total', 'disciplinas no total'), '#/refazer', '#1B1512', SIT.refazer.ic, 'forte')}
@@ -113,7 +113,7 @@ const T = {
     <section class="bloco"><h2>Histórico</h2><ul class="lista">${D.historico.slice(0, 15).map(h => `<li>${quando(h.data)}: ${esc(h.origem)}</li>`).join('')}</ul></section></div></div>${rodape()}</div>`;
   },
 };
-const rodape = () => `<p class="roda">Nota mínima para aprovação: ${f1(D.minimo)}. Média geral: média simples das disciplinas, calculada neste painel. Dados acadêmicos de uso interno, sujeitos à LGPD.</p>`;
+const rodape = () => `<p class="roda"><b>MBA Gestão Estratégica de Valor</b> · Turma 1. Nota mínima para aprovação: ${f1(D.minimo)}. Média geral: média simples das disciplinas, calculada neste painel. Dados acadêmicos de uso interno, sujeitos à LGPD.</p>`;
 function lista() {
   const el = $('#lista'); if (!el) return; const r = rota().v;
   if (r === 'refazer') {

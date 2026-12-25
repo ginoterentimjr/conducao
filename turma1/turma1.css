@@ -95,3 +95,7 @@ table{border-collapse:separate;border-spacing:0;font-size:13.5px;width:100%}th,t
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{@page{size:A4 landscape;margin:11mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.topo,.filtros,.lapis,.x,.dica,.aviso{display:none!important}body{background:#fff}.card,.bloco,.ln{break-inside:avoid}.tab{max-height:none;overflow:visible;border:0}.mat{font-size:9.5px}.mat th,.mat td{padding:3px;position:static!important;min-width:0!important}.mat th{font-size:8px}.capa>div,.faixa>div{padding:26px 20px}.miolo{padding:16px 0}.gaveta{position:static}.gaveta aside{position:static;width:100%}.gcab{position:static}body.ficha main{display:none}body:not(.ficha) .gaveta{display:none}.cards{grid-template-columns:repeat(3,1fr)}.grade{grid-template-columns:1.35fr 1fr}.kpis{grid-template-columns:repeat(6,1fr)}}
 .lin.alta{padding:12px 6px}.lin.alta .tri{height:28px}.lin small{color:var(--cinza);font-size:12.5px}
+
+.capa .mba{position:absolute;right:32px;top:44px;height:196px;filter:drop-shadow(0 0 18px rgba(27,21,18,.9))}
+.capa h1{max-width:min(820px,calc(100% - 210px))}
+@media(max-width:760px){.capa .mba{position:static;display:block;height:120px;margin:0 0 22px}.capa h1{max-width:none}}
