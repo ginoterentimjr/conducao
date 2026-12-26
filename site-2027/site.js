@@ -3,8 +3,8 @@ const D=document,$=(s,r=D)=>r.querySelector(s),$$=(s,r=D)=>[...r.querySelectorAl
 const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,TAU=Math.PI*2,rnd=(a,b)=>a+Math.random()*(b-a),C={d:'#C9A24D',o:'#E5662C',p:'#2F6B6F',a:'#7A4E6D',t:'#B04A1C'};
 /* menu */
 const topo=$('.topo');$('.abre')?.addEventListener('click',e=>{const a=topo.classList.toggle('mab');e.currentTarget.setAttribute('aria-expanded',a);e.currentTarget.setAttribute('aria-label',a?'Fechar menu':'Abrir menu')});
-$$('.nav li>button').forEach(b=>b.addEventListener('click',()=>{const li=b.parentElement,a=!li.classList.contains('ab');$$('.nav li.ab').forEach(x=>{x.classList.remove('ab');$('button',x)?.setAttribute('aria-expanded',false)});li.classList.toggle('ab',a);b.setAttribute('aria-expanded',a)}));
-D.addEventListener('click',e=>{if(!e.target.closest('.nav'))$$('.nav li.ab').forEach(x=>x.classList.remove('ab'))});D.addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.nav li.ab').forEach(x=>x.classList.remove('ab'));topo?.classList.remove('mab')}});
+$$('.nav li>button').forEach(b=>b.addEventListener('click',()=>{const li=b.parentElement,a=!li.classList.contains('aberto');$$('.nav li.aberto').forEach(x=>{x.classList.remove('aberto');$('button',x)?.setAttribute('aria-expanded',false)});li.classList.toggle('aberto',a);b.setAttribute('aria-expanded',a)}));
+D.addEventListener('click',e=>{if(!e.target.closest('.nav'))$$('.nav li.aberto').forEach(x=>x.classList.remove('aberto'))});D.addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.nav li.aberto').forEach(x=>x.classList.remove('aberto'));topo?.classList.remove('mab')}});
 /* aparições */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vi');io.unobserve(e.target)}}),{rootMargin:'0px 0px -7% 0px',threshold:.06});$$('.rev').forEach(e=>io.observe(e));
 /* contagem regressiva, com as datas reais das turmas */
