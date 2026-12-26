@@ -2,7 +2,7 @@
 @font-face{font-family:Poppins;src:url(../fonts/Poppins-Medium.ttf);font-weight:500;font-display:swap}
 @font-face{font-family:Poppins;src:url(../fonts/Poppins-Bold.ttf);font-weight:700;font-display:swap}
 :root{--tinta:#2A211C;--escuro:#1B1512;--creme:#F6F2EC;--papel:#FFFDF9;--laranja:#E5662C;--terra:#B04A1C;--ouro:#C9A24D;--cinza:#6D625B;--borda:#E2D9CD;
---refazer:#B04A1C;--decidir:#7A4E6D;--correcao:#A87A1E;--recuperacao:#2F6B6F;--conferir:#4E6E8E;--ok:#5E7D52}
+--refazer:#B04A1C;--decidir:#7A4E6D;--correcao:#A87A1E;--recuperacao:#2F6B6F;--conferir:#4E6E8E;--ok:#5E7D52;--especial:#6D625B}
 *{box-sizing:border-box}[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--creme);color:var(--tinta);font:15px/1.5 Poppins,system-ui,sans-serif}

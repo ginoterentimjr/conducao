@@ -14,10 +14,11 @@ const SIT = {
   correcao: { r: 'Em correção', l: 'Recuperação entregue, em correção', c: 'var(--correcao)', x: 4, ic: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z' },
   recuperacao: { r: 'Em recuperação', l: 'Com direito à recuperação', c: 'var(--recuperacao)', x: 5, ic: 'M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18' },
   conferir: { r: 'A conferir', l: 'Nota abaixo de 7 sem marcação', c: 'var(--conferir)', x: 6, ic: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M21 21l-5-5' },
+  especial: { r: 'Caso especial', l: 'Percurso definido pela coordenação', c: 'var(--especial)', x: 6, ic: 'M6 3v18M6 5h11l-3 4 3 4H6' },
   ok: { r: 'Sem pendência', l: 'Sem pendência', c: 'var(--ok)', ic: 'M5 12l5 5L20 7' },
 };
-const ORD = ['refazer', 'decidir', 'correcao', 'recuperacao', 'conferir'];
-const MOT = { insuficiente: 'Fez a recuperação e não alcançou 7', nao_entregue: 'Não entregou a recuperação', direta: 'Reprovação direta', ingresso: 'Ingressou depois do início' };
+const ORD = ['refazer', 'decidir', 'correcao', 'recuperacao', 'conferir', 'especial'];
+const MOT = { insuficiente: 'Fez a recuperação e não alcançou 7', nao_entregue: 'Não entregou a recuperação', direta: 'Reprovação direta', ingresso: 'Ingressou depois do início', transferido: 'Transferido para a Turma 2', sem_certificado: 'Cursa sem o certificado' };
 let D = null, SHA = null, F = { q: '', mod: '', sit: '', disc: '', mot: '', faixa: '', ord: 'nome' }, porDisc = false, imp = null;
 const cfg = () => { try { return JSON.parse(localStorage.getItem(CFGK)) || {}; } catch (e) { return {}; } };
 const repo = () => cfg().repo || 'ginoterentimjr/conducao-dados';
