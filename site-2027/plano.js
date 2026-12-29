@@ -3,7 +3,7 @@
 const el=(t,c,h)=>{const n=D.createElement(t);if(c)n.className=c;if(h!=null)n.innerHTML=h;return n};
 /* textos em português; cada idioma troca o que precisa em window.GT_T.plano */
 const n0=['nenhuma','uma','duas','três','quatro','cinco','seis','sete','oito','nove','dez','onze','doze','treze','quatorze'],E=(k,s,p)=>`${n0[k]} ${k>1?p:s}`;
-const T=Object.assign({loc:'pt-BR',e:' e ',v:', ',min:t=>t[0].toLowerCase()+t.slice(1),fase:[['Exploração','PMRL 1 a 3','Protótipos e ciclos curtos, para confirmar o problema e a solução.'],['Entrega','PMRL 4 a 6','Entregas frequentes, com ajuste a cada retorno de quem usa.'],['Escala','PMRL 7 a 9','Plano detalhado, padrão e medição de eficiência.']],
+const T=Object.assign({loc:'pt-BR',e:' e ',v:', ',min:t=>/^.[A-Z]/.test(t)?t:t[0].toLowerCase()+t.slice(1),fase:[['Exploração','PMRL 1 a 3','Protótipos e ciclos curtos, para confirmar o problema e a solução.'],['Entrega','PMRL 4 a 6','Entregas frequentes, com ajuste a cada retorno de quem usa.'],['Escala','PMRL 7 a 9','Plano detalhado, padrão e medição de eficiência.']],
 semb:'linha de base em apuração',mi:x=>`R$ ${x} mi`,milh:x=>`R$ ${x} milhões`,pt:'pontos',mil:'R$ milhões',de:n=>`de ${n}`,
 geral:(o,f,k,v,q)=>`Com ${o}, ${f?'a fronteira eficiente escolhe':'a lista por ordem de valor escolhe'} <b>${E(k,'iniciativa','iniciativas')}</b>, com ${v} pontos de valor e risco ${q}.`,
 sem:(l,k)=>` ${k>1?'Ficam':'Fica'} sem iniciativa: <b>${l}</b>.`,todas:' Todas as metas têm ao menos uma iniciativa.',falta:' Neste orçamento, nenhuma combinação atende todas as metas com ligação forte. Aumente o orçamento para ver a diferença.',compara:(v,q)=>` A fronteira chega a ${v} pontos com risco ${q}, no mesmo orçamento.`,
