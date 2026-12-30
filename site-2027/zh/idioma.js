@@ -1,6 +1,6 @@
 /* interface em chinês simplificado */
 (()=>{const E=(k,s)=>`${k} ${s}`;
-window.GT_T={vivas:["项目组合成本", "预期价值", "成本相同，价值更高"],abre:'打开菜单',fecha:'关闭菜单',x:'关闭',un:{dias:'天',horas:'小时',min:'分',seg:'秒'},comecou:'本期已开课。',comeca:'距开课还有',encerra:'距报名截止还有',falta:(d,h,m,s)=>`${d} 天 ${h} 小时 ${m} 分 ${s} 秒`,ver:'查看本期',
+window.GT_T={vy:'在 YouTube 上打开',vp:'视频已停止，窗口即将关闭。',vc:'继续观看',vd:'视频',vivas:["项目组合成本", "预期价值", "成本相同，价值更高"],abre:'打开菜单',fecha:'关闭菜单',x:'关闭',un:{dias:'天',horas:'小时',min:'分',seg:'秒'},comecou:'本期已开课。',comeca:'距开课还有',encerra:'距报名截止还有',falta:(d,h,m,s)=>`${d} 天 ${h} 小时 ${m} 分 ${s} 秒`,ver:'查看本期',
 mba2:'战略价值管理 MBA 第 2 期',mba:'战略价值管理 MBA',
 qr:['需要有测评方面的经验吗？','认证是怎样进行的？','这项培训对我的工作有用吗？'],qm:['每周需要投入多少时间？','哪种方式适合我？','可以由公司付款吗？'],qc:['非技术背景的人适合吗？','如果缺席一晚怎么办？','公司可以为团队报名吗？'],ar:'立即报名',ac:'前往课程页面',
 foto:'Gino Terentim 微笑着',fale:'与 Gino 对话',bom:'很高兴您来到这里。您还需要了解什么才能做决定？',perg:'您的问题',pal:'请用自己的话写下来',envia:'发送给 Gino',zapn:'对话将在公司 WhatsApp 中打开：+55 61 99293-2356。',mp:(n,t)=>`您好，Gino。我想咨询 ${n}${t?'：'+t:'。'}`,
